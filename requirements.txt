@@ -18,3 +18,4 @@ unicorn-fy
 unicorn-binance-rest-api>=2.1.2
 websocket-client
 websockets==10.4
+urllib3>=2.5.0 # not directly required, pinned by Snyk to avoid a vulnerability
